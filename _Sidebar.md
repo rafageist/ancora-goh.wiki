@@ -20,7 +20,7 @@
 - **Algorithms**
   - [[Generation-Algorithm]]
   - [[MPI-and-Placement]]
-  - [[PriorizA-in-Timetabling]]
+  - [[Prioriza-in-Timetabling]]
 - **Operation**
   - [[Analytics-and-Reporting]]
   - [[Security-and-Operations]]

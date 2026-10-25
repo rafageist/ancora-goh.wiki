@@ -48,13 +48,13 @@ Source context: [[Use-Cases]]. Original image retained unchanged.
 
 ## Figure 27: Priority-level illustration
 
-Source context: [[PriorizA-in-Timetabling]]. Original image retained unchanged.
+Source context: [[Prioriza-in-Timetabling]]. Original image retained unchanged.
 
 ![Historical Figure 27: Priority-level illustration](images/figure-27.png)
 
 ## Figure 28: Level weighting illustration
 
-Source context: [[PriorizA-in-Timetabling]]. Original image retained unchanged.
+Source context: [[Prioriza-in-Timetabling]]. Original image retained unchanged.
 
 ![Historical Figure 28: Level weighting illustration](images/figure-28.png)
 

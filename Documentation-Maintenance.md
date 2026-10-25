@@ -19,11 +19,11 @@ The main software repository should eventually hold **canonical Markdown** that 
 3. On each release, record code tag, documentation revision and test/benchmark dataset versions.
 4. Treat equations and mathematical claims as controlled artifacts; review notation and examples before changing them.
 5. Protect the original thesis and scanned endorsements. Do not publish identifiable information or signatures without review and authorization.
-6. Keep related PriorizA research connected but independently versioned.
+6. Keep related Prioriza research connected but independently versioned.
 
 ## Suggested future automated build
 
-A possible pipeline is `versioned Markdown → wiki publication → controlled PDF assembly → attachment to GitHub Release`. Any chosen renderer must support Mermaid diagrams or pre-render their SVG/PNG equivalents, and it must correctly render LaTeX equations (notably in [[PriorizA-in-Timetabling]]). A PDF workflow that omits math or diagrams is not equivalent to the wiki.
+A possible pipeline is `versioned Markdown → wiki publication → controlled PDF assembly → attachment to GitHub Release`. Any chosen renderer must support Mermaid diagrams or pre-render their SVG/PNG equivalents, and it must correctly render LaTeX equations (notably in [[Prioriza-in-Timetabling]]). A PDF workflow that omits math or diagrams is not equivalent to the wiki.
 
 ## Packaging notes
 
@@ -35,4 +35,4 @@ A possible pipeline is `versioned Markdown → wiki publication → controlled P
 
 ## Initial review gates
 
-Review the main domain definitions, HRT's direction/non-transitivity, all PriorizA equations, algorithm descriptions, and any assertions about actual PHP functionality before accepting the wiki as a fully validated specification.
+Review the main domain definitions, HRT's direction/non-transitivity, all Prioriza equations, algorithm descriptions, and any assertions about actual PHP functionality before accepting the wiki as a fully validated specification.

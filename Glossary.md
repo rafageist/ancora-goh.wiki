@@ -26,7 +26,7 @@ This glossary standardizes the historical Spanish terminology into English. The 
 | Zone priority | ZPriori | Preference value for placing a classification of activity in certain slots |
 | Possible-Start Matrix (MPI) | Matriz de Posibles Inicios | Matrix of feasible activity start positions given constraints |
 | Educational workload | higiene educacional | Configurable daily aggregate of physical/mental effort for teachers and cohorts |
-| PriorizA method | Método Prioriza | Multi-criterion method assigning ordinal importance levels, historically used in activity ordering |
+| Prioriza method | Método Prioriza | Multi-criterion method assigning ordinal importance levels, historically used in activity ordering |
 | Fixed assignment | actividad fija | Manually locked scheduled activity that subsequent generation must preserve |
 | Planner | planificador | Authorized user organizing timetable data and assignments |
 

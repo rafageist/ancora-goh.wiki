@@ -16,7 +16,7 @@ This map describes how the **technical/scientific substance** of the 2010 thesis
 | Chapter 3: actors, use cases, functional requirements | [[Functional-Requirements]], [[Use-Cases]] | Role and use-case catalogue reconstructed |
 | Chapter 3: non-functional requirements | [[Functional-Requirements]], [[Security-and-Operations]] | Historical qualitative targets separated from proposed testable criteria |
 | Chapter 4: algorithm and activity placement | [[Generation-Algorithm]], [[MPI-and-Placement]] | Core heuristic and selection trade-offs reconstructed |
-| Chapter 4: PriorizA within generator | [[PriorizA-in-Timetabling]] | Discrete method, mathematics and original timetabling role preserved |
+| Chapter 4: Prioriza within generator | [[Prioriza-in-Timetabling]] | Discrete method, mathematics and original timetabling role preserved |
 | Chapter 4: design classes/packages, data and deployment diagrams | [[Architecture]], [[Data-Model]], [[Historical-Diagrams]] | English descriptions with original technical figures archived |
 | Chapter 4: UI, help, error handling | [[Analytics-and-Reporting]], [[Deployment-and-Errors]] | Converted from 2010-specific presentation to behavior and operational considerations |
 | Chapter 5: feasibility | [[Feasibility-and-Research-Metrics]] | Historical estimate separated from current planning; contradictions flagged |

@@ -1,10 +1,10 @@
-# PriorizA in the Timetable Generator
+# Prioriza in the Timetable Generator
 
 *Source: thesis §4.2.3, especially the terminology, leveling method, weighted level matrix and resource-allocation variants.*
 
 ## Purpose and project boundary
 
-**PriorizA** is a multi-criterion decision prioritization method developed as a distinct line of research. It has variants for **discrete** and **continuous** decision variables; the historical Áncora GOH generator uses the **discrete** approach. This page reconstructs the parts explained in the 2010 timetable thesis and should not be treated as the full modern PriorizA research specification.
+**Prioriza** is a multi-criterion decision prioritization method developed as a distinct line of research. It has variants for **discrete** and **continuous** decision variables; the historical Áncora GOH generator uses the **discrete** approach. This page reconstructs the parts explained in the 2010 timetable thesis and should not be treated as the full modern Prioriza research specification.
 
 ## Basic concepts
 
@@ -47,7 +47,7 @@ $$
 e_i=Fn(s_i)
 $$
 
-An element \(k\) at the highest priority satisfies \(e_k=1\). This is the mathematical description in the historical source; exact domain restrictions and normalization assumptions should be verified against the independent PriorizA specification before treating this as a general public library contract.
+An element \(k\) at the highest priority satisfies \(e_k=1\). This is the mathematical description in the historical source; exact domain restrictions and normalization assumptions should be verified against the independent Prioriza specification before treating this as a general public library contract.
 
 ## Important caveat about leveling and weights
 
@@ -83,5 +83,5 @@ The generator applies this discrete method to order activity placement. Its inpu
 - Define exactly how ties and changes in the candidate population affect priority levels.
 - Establish whether weights represent ordinal, interval or ratio meaning in each variant.
 - Confirm which leveling function is used for the final score and its sense of optimization.
-- Publish standalone test vectors for PriorizA outside the timetabling system.
+- Publish standalone test vectors for Prioriza outside the timetabling system.
 - Compare its placement decisions with objective alternatives on controlled problem instances.

@@ -6,7 +6,7 @@
 
 The original design asks: **What changes when an activity is placed at one possible slot rather than another?** Differences include restrictions, number and eligibility of teachers, places and portable resources, and how the placement affects each teacher's existing daily activity distribution.
 
-The generator progressively places activities rather than enumerating all global timetable combinations. It uses **PriorizA** to select activities that need attention and then searches valid positions with a preference-driven placement strategy.
+The generator progressively places activities rather than enumerating all global timetable combinations. It uses **Prioriza** to select activities that need attention and then searches valid positions with a preference-driven placement strategy.
 
 ## Scope of one generation request
 
@@ -18,7 +18,7 @@ Generation is initiated for a **specialty, academic level and period** after req
 2. Order subjects by descending number of required activities.
 3. Construct a stepped or layered list of activity templates.
 4. Traverse the list and activity classifications using one of two supported traversal orders.
-5. At each iteration, use the discrete PriorizA ranking to select an activity for placement.
+5. At each iteration, use the discrete Prioriza ranking to select an activity for placement.
 6. Iterate over time-slot **priority zones** for the activity classification.
 7. For each zone, try either **directional placement** or **priority-based placement**, as selected by the planner.
 8. Prefer a day that already contains more work for the candidate instructor(s), where feasible, to reduce distinct working days.
@@ -29,7 +29,7 @@ Generation is initiated for a **specialty, academic level and period** after req
 flowchart TD
     A[Select specialty, level, period] --> B[Build and order activity lists]
     B --> C[Choose traversal of activity/classification]
-    C --> D[Rank candidate activities with PriorizA]
+    C --> D[Rank candidate activities with Prioriza]
     D --> E[Try classification priority zones]
     E --> F[Compute feasible starts and eligible resources]
     F --> G{Any feasible placement?}
@@ -48,7 +48,7 @@ flowchart TD
 
 These can produce different placements even with the same inputs. They are not equivalent to reversing weekdays or slots.
 
-## Original PriorizA criteria (Table 4)
+## Original Prioriza criteria (Table 4)
 
 | Measured parameter | Leveling preference |
 | --- | --- |

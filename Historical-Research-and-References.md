@@ -8,7 +8,7 @@ This section preserves the scientific history without making any particular nati
 
 The work approached two interconnected questions: (1) an information model general enough for multiple forms of schooling, and (2) a heuristic algorithm for the difficult combinatorial problem of placing academic activities.
 
-It also presented **PriorizA**, a decision prioritization method whose discrete variant was used in the timetable generator. Its independent scientific investigation and implementation are distinct from Áncora GOH's maintenance roadmap.
+It also presented **Prioriza**, a decision prioritization method whose discrete variant was used in the timetable generator. Its independent scientific investigation and implementation are distinct from Áncora GOH's maintenance roadmap.
 
 ## What is excluded from the new engineering specification
 

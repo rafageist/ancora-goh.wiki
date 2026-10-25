@@ -14,7 +14,7 @@ Architecture.md
 Data-Model.md
 Generation-Algorithm.md
 MPI-and-Placement.md
-PriorizA-in-Timetabling.md
+Prioriza-in-Timetabling.md
 Analytics-and-Reporting.md
 Security-and-Operations.md
 Deployment-and-Errors.md

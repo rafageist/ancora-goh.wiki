@@ -16,7 +16,7 @@ This wiki is an **English engineering adaptation** of the original *Áncora GOH 
 | Domain | [[Domain-Model]] · [[Time-and-Periodicity]] · [[Activities-and-Student-Groups]] · [[Resources-and-Assignments]] |
 | Rules | [[Constraints-and-Inheritance]] · [[Educational-Workload]] |
 | System | [[Functional-Requirements]] · [[Use-Cases]] · [[Architecture]] · [[Data-Model]] |
-| Algorithms | [[Generation-Algorithm]] · [[MPI-and-Placement]] · [[PriorizA-in-Timetabling]] |
+| Algorithms | [[Generation-Algorithm]] · [[MPI-and-Placement]] · [[Prioriza-in-Timetabling]] |
 | Delivery | [[Analytics-and-Reporting]] · [[Security-and-Operations]] · [[Deployment-and-Errors]] · [[Verification-and-Validation]] |
 | Historical reference | [[Historical-Research-and-References]] · [[Historical-Diagrams]] · [[Feasibility-and-Research-Metrics]] · [[Source-to-Wiki-Map]] · [[Documentation-Maintenance]] |
 
@@ -25,7 +25,7 @@ This wiki is an **English engineering adaptation** of the original *Áncora GOH 
 - [Áncora GOH — PHP/PostgreSQL](https://github.com/rafageist/ancora-goh): web version whose modernization is in progress.
 - [Áncora — VB6](https://github.com/rafageist/ancora-vb6): earlier desktop implementation, valuable for understanding original behavior and regression scenarios.
 - [Modernization epic](https://github.com/rafageist/ancora-goh/issues/1): implementation planning and change tracking.
-- PriorizA is a distinct decision-prioritization research method; this wiki documents its **use within the timetable generator**, not a complete specification of its independent discrete and continuous variants.
+- Prioriza is a distinct decision-prioritization research method; this wiki documents its **use within the timetable generator**, not a complete specification of its independent discrete and continuous variants.
 
 ## Reader convention
 
