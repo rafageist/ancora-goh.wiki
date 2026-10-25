@@ -1,0 +1,152 @@
+{
+  "title": "Áncora GOH Engineering Documentation",
+  "source": "Original Áncora GOH 2.0 thesis (June 2010)",
+  "adaptation": "English engineering rewrite, not literal translation or implementation conformance certification",
+  "pages": 28,
+  "historical_technical_figures": [
+    {
+      "source_image": "image14.png",
+      "output": "images/figure-14.png",
+      "caption": "Planning projects overlapping in a Gantt-style timeline",
+      "section": "Time-and-Periodicity"
+    },
+    {
+      "source_image": "image15.png",
+      "output": "images/figure-15.png",
+      "caption": "Time restrictions and inheritance before applying HRT",
+      "section": "Constraints-and-Inheritance"
+    },
+    {
+      "source_image": "image16.png",
+      "output": "images/figure-16.png",
+      "caption": "Effective time restrictions after HRT",
+      "section": "Constraints-and-Inheritance"
+    },
+    {
+      "source_image": "image18.png",
+      "output": "images/figure-18.png",
+      "caption": "Template-specific assignment of teachers and locations",
+      "section": "Resources-and-Assignments"
+    },
+    {
+      "source_image": "image19.jpeg",
+      "output": "images/figure-19.jpg",
+      "caption": "Historical domain class diagram",
+      "section": "Domain-Model"
+    },
+    {
+      "source_image": "image23.jpeg",
+      "output": "images/figure-23.jpg",
+      "caption": "Original package dependency diagram",
+      "section": "Architecture"
+    },
+    {
+      "source_image": "image24.jpg",
+      "output": "images/figure-24.jpg",
+      "caption": "Historical use-case diagram",
+      "section": "Use-Cases"
+    },
+    {
+      "source_image": "image27.png",
+      "output": "images/figure-27.png",
+      "caption": "Priority-level illustration",
+      "section": "PriorizA-in-Timetabling"
+    },
+    {
+      "source_image": "image28.png",
+      "output": "images/figure-28.png",
+      "caption": "Level weighting illustration",
+      "section": "PriorizA-in-Timetabling"
+    },
+    {
+      "source_image": "image45.png",
+      "output": "images/figure-45.png",
+      "caption": "Stepped list of activities before generation",
+      "section": "Generation-Algorithm"
+    },
+    {
+      "source_image": "image48.jpeg",
+      "output": "images/figure-48.jpg",
+      "caption": "Design class diagram",
+      "section": "Architecture"
+    },
+    {
+      "source_image": "image49.jpeg",
+      "output": "images/figure-49.jpg",
+      "caption": "Logical data model overview",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image50.jpeg",
+      "output": "images/figure-50.jpg",
+      "caption": "Logical data model: student organization",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image51.jpeg",
+      "output": "images/figure-51.jpg",
+      "caption": "Logical data model: resources",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image52.jpeg",
+      "output": "images/figure-52.jpg",
+      "caption": "Logical data model: restrictions",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image53.jpeg",
+      "output": "images/figure-53.jpg",
+      "caption": "Logical data model: activities",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image54.jpeg",
+      "output": "images/figure-54.jpg",
+      "caption": "Logical data model: time",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image55.jpeg",
+      "output": "images/figure-55.jpg",
+      "caption": "Physical data model and table dependencies",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image56.jpeg",
+      "output": "images/figure-56.jpg",
+      "caption": "Physical data model: time",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image57.jpeg",
+      "output": "images/figure-57.jpg",
+      "caption": "Physical data model: restrictions",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image58.jpeg",
+      "output": "images/figure-58.jpg",
+      "caption": "Physical data model: student organization",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image59.jpeg",
+      "output": "images/figure-59.jpg",
+      "caption": "Physical data model: resources",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image60.jpeg",
+      "output": "images/figure-60.jpg",
+      "caption": "Physical data model: activity configuration",
+      "section": "Data-Model"
+    },
+    {
+      "source_image": "image61.jpeg",
+      "output": "images/figure-61.jpg",
+      "caption": "Historical deployment diagram",
+      "section": "Deployment-and-Errors"
+    }
+  ]
+}

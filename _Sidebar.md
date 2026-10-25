@@ -1,0 +1,34 @@
+**Áncora GOH**
+
+- [[Home]]
+- **Foundations**
+  - [[System-Overview]]
+  - [[Academic-Planning-Workflow]]
+  - [[Glossary]]
+- **Domain**
+  - [[Domain-Model]]
+  - [[Time-and-Periodicity]]
+  - [[Activities-and-Student-Groups]]
+  - [[Resources-and-Assignments]]
+  - [[Constraints-and-Inheritance]]
+  - [[Educational-Workload]]
+- **Requirements & Architecture**
+  - [[Functional-Requirements]]
+  - [[Use-Cases]]
+  - [[Architecture]]
+  - [[Data-Model]]
+- **Algorithms**
+  - [[Generation-Algorithm]]
+  - [[MPI-and-Placement]]
+  - [[PriorizA-in-Timetabling]]
+- **Operation**
+  - [[Analytics-and-Reporting]]
+  - [[Security-and-Operations]]
+  - [[Deployment-and-Errors]]
+  - [[Verification-and-Validation]]
+- **References**
+  - [[Historical-Research-and-References]]
+  - [[Historical-Diagrams]]
+  - [[Feasibility-and-Research-Metrics]]
+  - [[Source-to-Wiki-Map]]
+  - [[Documentation-Maintenance]]
